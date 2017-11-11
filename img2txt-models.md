@@ -1,1 +1,1 @@
-https://github.com/tensorflow/models/issues/466
+[Pre-trained models for img2txt](https://github.com/tensorflow/models/issues/466)
